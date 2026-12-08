@@ -1,0 +1,35 @@
+# Consultants Platform
+
+Single-page, SEO-optimised landing article targeting the keyword **"adhd experts"**.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | Main page: luxury, premium, animated theme with a 2,500+ word article |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | Sitemap with the page and its main images |
+| `README.md` | This file |
+
+## Features
+
+- Semantic HTML: one `h1`, structured `h2` / `h3` headings, `article`, `figure`, `nav`, `table`
+- On-page SEO: title, meta description, canonical, Open Graph, Twitter card
+- JSON-LD structured data: `Article` and `FAQPage`
+- Content built from the OllieDx offer: DSM-5 aligned ADHD screening, 360° behavioural insights, EHC journey, NHS Right to Choose, SEND compliance, autism / OCD / anxiety assessment, GP-ready reports
+- Images: each figure has a built-in animated SVG illustration underneath the photo, so the layout is never empty even if a photo fails to load
+- Luxury palette: midnight navy, deep plum and champagne gold
+- Animations: floating background glow, shimmering heading, scroll reveal, hover lifts, reading-progress bar (all disabled for users who prefer reduced motion)
+- Fully responsive, no external JS libraries
+- No phone number and no call button
+
+## Link rule
+
+The anchor text **"See More"** appears once only, in the second paragraph, pointing to `http://www.olliedx.com/consultants/`. That URL is not used anywhere else in the files.
+
+## Before publishing
+
+1. Replace `https://www.olliedx.com/` in the canonical tag, Open Graph URL, JSON-LD, `robots.txt` and `sitemap.xml` with the final live URL of this page if it differs.
+2. Optionally download the Unsplash photos, host them on your own server and update the `src` paths for maximum speed and reliability.
+3. Upload all four files to the site root.
+4. Submit `sitemap.xml` in Google Search Console.
